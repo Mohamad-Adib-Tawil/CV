@@ -108,6 +108,22 @@
 
   const projects = [
     {
+      id: "dtms-attendance",
+      slug: "dtms-attendance",
+      name: "DTMS Attendance",
+      heroLabel: { en: "DEVMMND · Staff attendance", ar: "DEVMMND · حضور الموظفين" },
+      tech: ["Flutter", "Dart", "Geolocation", "QR Scanning"],
+      image: {
+        src: "assets/projects/dtms-attendance/icon.png",
+        alt: { en: "DTMS Attendance app icon", ar: "أيقونة تطبيق حضور DTMS" },
+      },
+      description: {
+        en: "Developed DEVMMND’s Flutter attendance app. Staff scan a QR code that refreshes every 15 seconds using their own phone within 50 meters of the center. The app shows attendance statistics and daily reports with total hours worked.",
+        ar: "طوّرت تطبيق Flutter لتسجيل الحضور في شركة DEVMMND. يمسح الموظف من هاتفه رمز QR يتجدّد كل ١٥ ثانية، ضمن نطاق ٥٠ متراً من المركز. يعرض التطبيق إحصائيات الحضور وتقريراً يومياً بإجمالي ساعات الدوام.",
+      },
+      links: { figma: "https://www.figma.com/design/Z6YEXxQKTFejz2s9qA50vb/DTMS-%E2%80%94-Product-Design?node-id=43-99" },
+    },
+    {
       id: "kivo",
       slug: "kivo",
       name: "Kivo",
@@ -1146,6 +1162,13 @@
       ],
       other: [
         {
+          id: "dtms-attendance",
+          category: "Staff attendance · Mobile app",
+          summary: "Developed the Flutter attendance app for DEVMMND, with location checks, QR scanning from the employee’s phone, and attendance statistics.",
+          proof: "50-meter radius · QR refresh every 15 seconds · Daily hours reports",
+          tech: ["Flutter", "Dart"],
+        },
+        {
           id: "beroya",
           category: "Arabic-first automotive marketplace",
           summary: "A bilingual car showroom for selling and renting vehicles, with search, editable prices, favorites, profiles, and customer-to-admin chat.",
@@ -1398,6 +1421,13 @@
         },
       ],
       other: [
+        {
+          id: "dtms-attendance",
+          category: "حضور الموظفين · تطبيق موبايل",
+          summary: "طوّرت تطبيق Flutter لتسجيل حضور موظفي DEVMMND مع التحقق من الموقع، ومسح رمز QR من هاتف الموظف، وعرض إحصائيات الحضور.",
+          proof: "نطاق ٥٠ متراً · رمز يتجدّد كل ١٥ ثانية · تقرير يومي بساعات الدوام",
+          tech: ["Flutter", "Dart"],
+        },
         {
           id: "beroya",
           category: "سوق سيارات مصمم للعربية أولاً",
