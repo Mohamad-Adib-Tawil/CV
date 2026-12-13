@@ -114,7 +114,7 @@
       heroLabel: { en: "DEVMMND · Staff attendance", ar: "DEVMMND · حضور الموظفين" },
       tech: ["Flutter", "Dart", "Geolocation", "QR Scanning"],
       image: {
-        src: "assets/projects/dtms-attendance/icon.png",
+        src: "assets/projects/dtms-attendance/launch-mark.png",
         alt: { en: "DTMS Attendance app icon", ar: "أيقونة تطبيق حضور DTMS" },
       },
       description: {
@@ -122,6 +122,16 @@
         ar: "طوّرت تطبيق Flutter لتسجيل الحضور في شركة DEVMMND. يمسح الموظف من هاتفه رمز QR يتجدّد كل ١٥ ثانية، ضمن نطاق ٥٠ متراً من المركز. يعرض التطبيق إحصائيات الحضور وتقريراً يومياً بإجمالي ساعات الدوام.",
       },
       links: { figma: "https://www.figma.com/design/Z6YEXxQKTFejz2s9qA50vb/DTMS-%E2%80%94-Product-Design?node-id=43-99" },
+      media: {
+        screenshots: [
+          { src: "assets/projects/dtms-attendance/screenshots/today.png", alt: { en: "Today screen with the attendance timer and office proximity", ar: "شاشة اليوم مع مؤقّت الدوام وحالة التواجد ضمن نطاق المكتب" } },
+          { src: "assets/projects/dtms-attendance/screenshots/report.png", alt: { en: "Attendance report with total hours and a day-by-day breakdown", ar: "تقرير الحضور مع إجمالي ساعات الدوام وتفصيلها حسب اليوم" } },
+          { src: "assets/projects/dtms-attendance/screenshots/qr-scan.png", alt: { en: "Office QR scanner", ar: "شاشة مسح رمز QR الخاص بالمكتب" } },
+          { src: "assets/projects/dtms-attendance/screenshots/history.png", alt: { en: "Attendance history with weekly hours and statuses", ar: "سجل الحضور مع الساعات الأسبوعية وحالات الأيام" } },
+          { src: "assets/projects/dtms-attendance/screenshots/daily-details.png", alt: { en: "Daily attendance detail with total hours and sessions", ar: "تفاصيل اليوم مع إجمالي ساعات الدوام وجلسات الحضور" } },
+          { src: "assets/projects/dtms-attendance/screenshots/statistics.png", alt: { en: "Attendance statistics with a chart of daily hours", ar: "إحصائيات الحضور مع مخطط ساعات الدوام اليومية" } },
+        ],
+      },
     },
     {
       id: "kivo",
