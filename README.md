@@ -26,7 +26,6 @@ CV/
 │     ├─ cv-data.js          # Shared content/data source
 │     └─ main.js             # UI rendering, theming, interactions, exports
 ├─ scripts/
-│  ├─ build_downloads.py     # Builds the four downloadable DOCX variants
 │  └─ generate_cv.js         # Optional DOCX/PDF generation script
 └─ README.md
 ```
@@ -42,19 +41,6 @@ CV/
 - Update CV content in `assets/js/cv-data.js`.
 - Adjust rendering behavior and interactions in `assets/js/main.js`.
 - Edit theme palettes and responsive layout rules in `assets/css/styles.css`.
-
-## Regenerate DOCX downloads
-
-Edit the relevant Flutter or Software Engineer source in `assets/cv/`.
-From the repository root, run these commands with an active Python virtual environment.
-
-```sh
-python -m pip install python-docx
-python scripts/build_downloads.py
-```
-
-The script generates four Word files (English and Arabic for each CV) in
-`assets/downloads/`. Update the PDF downloads separately when the content changes.
 
 ## Printing
 Use the browser’s print dialog (File → Print). The page includes optimized print CSS for A4.
